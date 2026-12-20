@@ -1,0 +1,11 @@
+# moritz-schaefer-eng local ignores (b9eece)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.mypy_cache/
